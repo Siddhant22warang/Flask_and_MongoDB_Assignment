@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "Alice", "role": "DevOps Engineer" },
+  { "id": 2, "name": "Bob", "role": "Backend Developer" },
+  { "id": 3, "name": "Charlie", "role": "Cloud Architect" }
+]
